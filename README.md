@@ -1,6 +1,16 @@
 # Telco Customer Churn MLOps
 
-An end-to-end machine-learning project that predicts whether a telecom customer will churn. It covers data preparation in a notebook, model training with a scikit-learn Random Forest, experiment tracking and model registration with MLflow, an MLflow Project definition, a Dockerfile, and a GitHub Actions workflow for retraining.
+**Train a churn classifier and trace the experiment from preprocessed data to a registered MLflow model.**
+
+[Install and run](#installation-and-setup) · [MLflow tracking](#experiment-tracking-and-model-registry) · [Evaluation](#model-training-and-evaluation)
+
+## Workflow
+
+Prepare the train and test CSVs in the preprocessing notebook. The training script fits a Random Forest, evaluates it on the test set, and logs an MLflow run. The repository also defines Docker packaging and a GitHub Actions retraining workflow.
+
+## Example walkthrough
+
+Run the training script with the prepared CSVs, then open the MLflow UI to inspect its parameters and artifacts. The documented test run reached **0.7915 accuracy** and **0.5540 F1**. Compare those figures with the separately labeled training metrics in the committed MLflow run.
 
 ## Table of Contents
 
